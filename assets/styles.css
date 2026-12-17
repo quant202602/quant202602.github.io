@@ -212,10 +212,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .play-overlay:hover .play-disc { transform: scale(1.07); background: var(--lime-soft); }
 .play-label {
   display: inline-flex; align-items: center; gap: 10px;
-  background: rgba(13, 14, 11, 0.78); border: 1px solid rgba(244, 241, 233, 0.18);
+  background: rgba(13, 14, 11, 0.9); border: 1px solid rgba(244, 241, 233, 0.24);
   border-radius: 99px; padding: 8px 14px;
+  color: var(--paper);
   font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
 }
 .play-label span { color: var(--lime); }
 .player-shell.is-playing .play-overlay,
